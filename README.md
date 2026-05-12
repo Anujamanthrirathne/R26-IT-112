@@ -213,10 +213,10 @@ A smart transport safety platform that verifies tourists and drivers using Face-
 
 | Member Name | Registration Number | Component |
 |---|---|---|
-| Shashika Lokuliyana | IT22082442 | AI Conversational Travel Analyzer |
+| Senevirathna T.M.N.D.L | IT22082442 | AI Conversational Travel Analyzer |
 | Anuja Manthrirathna | IT22607614 | Crowd Prediction & Tourism Flow Optimization |
-| IT22216014 | IT22216014 | Adaptive Emotion Recognition |
-| IT22176974 | IT22176974 | Smart Safety & Transport Verification |
+| Kaweeshwara M.D.O | IT22216014 | Adaptive Emotion Recognition |
+| Rupasinghe M.L.K.S | IT22176974 | Smart Safety & Transport Verification |
 
 ---
 
