@@ -17,5 +17,5 @@ __all__ = [
     "build_emotion_summary",
     "build_start_of_day_mood_recommendation",
     "sanitize_emotion_checkin",
-    "build_nearby_emotion_tips",
+    
 ]
