@@ -17,16 +17,7 @@ DEFAULT_RADIUS_METERS = 5_000
 MAX_RADIUS_METERS = 8_000
 CACHE_TTL_SECONDS = 30 * 60
 
-INDOOR_CATEGORIES = {
-    "museum",
-    "gallery",
-    "arts_centre",
-    "library",
-    "cinema",
-    "cafe",
-    "covered_market",
-    "shopping_mall",
-}
+
 QUIET_CATEGORIES = {
     "park",
     "garden",
