@@ -1,0 +1,20 @@
+{
+  "name": "TourUni — Sri Lanka AI Travel Planner",
+  "short_name": "TourUni",
+  "description": "Your AI travel assistant for Sri Lanka. Flights, routes, stays, crowd intelligence and weather.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#075F55",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle"],
+  "lang": "en"
+}
